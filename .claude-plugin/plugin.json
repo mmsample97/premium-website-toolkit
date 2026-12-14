@@ -1,0 +1,26 @@
+{
+  "author": {
+    "name": "Mustafa Morkas"
+  },
+  "description": "Checks a website against premium standards in plain words, including AI slop tells, layout, color, motion, and components, then gives toolkit picks and a fix draft for owner review. Draft only; no live site is changed.",
+  "displayName": "Premium Website Toolkit",
+  "documentationUrl": "https://github.com/mmsample97/premium-website-toolkit",
+  "homepage": "https://github.com/mmsample97/premium-website-toolkit",
+  "keywords": [
+    "premium-website",
+    "design-check",
+    "toolkit",
+    "layout",
+    "color",
+    "motion",
+    "components",
+    "ai-slop"
+  ],
+  "license": "MIT",
+  "name": "m97-premium-website-toolkit",
+  "repository": "https://github.com/mmsample97/premium-website-toolkit",
+  "version": "1.0.0",
+  "privacyPolicyUrl": "https://github.com/mmsample97/premium-website-toolkit#data-handling",
+  "supportUrl": "https://github.com/mmsample97/premium-website-toolkit/issues",
+  "termsOfServiceUrl": "https://github.com/mmsample97/premium-website-toolkit/blob/main/LICENSE"
+}
